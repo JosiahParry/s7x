@@ -13,6 +13,9 @@ Enum(value = NA_character_, variants = character(0), allow_na = NA)
 
 \item{allow_na}{Bool. Whether \code{NA_character_} is a valid value.}
 }
+\value{
+an S7 object with the \code{Enum} subclass.
+}
 \description{
 An enum is a single value among a set list of variants.
 Use \code{\link[=new_enum]{new_enum()}} to create concrete subclasses.

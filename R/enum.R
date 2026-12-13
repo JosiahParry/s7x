@@ -10,6 +10,7 @@
 #' GridShape <- new_enum("GridShape", c("Square", "Hexagon"))
 #' S7::S7_inherits(GridShape("Square"), Enum)
 #' @export
+#' @returns an S7 object with the `Enum` subclass.
 Enum <- S7::new_class(
   "Enum",
   properties = list(

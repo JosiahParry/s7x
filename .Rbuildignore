@@ -16,3 +16,4 @@ jarl.toml
 pkgdown
 .pre-commit-config.yaml
 ^cran-comments\.md$
+^CRAN-SUBMISSION$

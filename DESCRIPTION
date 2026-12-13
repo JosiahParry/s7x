@@ -4,8 +4,11 @@ Version: 1.0.0
 Authors@R:
     person("Josiah", "Parry", , "josiah.parry@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0001-9910-865X"))
-Description: Extends the 'S7' object system to define precise,
-    type-safe classes with less boilerplate.
+Description: Extends the 'S7' object system to define precise, type-safe
+    classes with less boilerplate. The package provides implementations
+    for enumerations, scalar properties, arrays, ranges, and gicoersion
+    with 'S3' vector types.  Additionally, 's7x' provides a fast and
+    generic json serializer and deserializer for 'S7' object.
 License: MIT + file LICENSE
 URL: https://s7x.josiah.rs/, https://github.com/JosiahParry/s7x
 BugReports: https://github.com/JosiahParry/s7x/issues
