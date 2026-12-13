@@ -24,6 +24,10 @@ Enum(value = NA_character_, variants = character(0), allow_na = NA)
 
   Bool. Whether `NA_character_` is a valid value.
 
+## Value
+
+an S7 object with the `Enum` subclass.
+
 ## Examples
 
 ``` r

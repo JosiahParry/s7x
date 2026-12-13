@@ -1,7 +1,10 @@
 # s7x: Extensions to the 'S7' Object System
 
 Extends the 'S7' object system to define precise, type-safe classes with
-less boilerplate.
+less boilerplate. The package provides implementations for enumerations,
+scalar properties, arrays, ranges, and gicoersion with 'S3' vector
+types. Additionally, 's7x' provides a fast and generic json serializer
+and deserializer for 'S7' object.
 
 ## See also
 
